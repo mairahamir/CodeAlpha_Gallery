@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body> 
+  <h1>My Image Gallery</h1>
+
+  <!-- Categories/Filters -->
+  <div class="categories">
+    <button class="filter-btn" data-category="all">All</button>
+    <button class="filter-btn" data-category="nature">Nature</button>
+    <button class="filter-btn" data-category="city">City</button>
+    <button class="filter-btn" data-category="people">People</button>
+  </div>
+
+
+  <!-- Gallery Grid -->
+  <div class="gallery" >
+    <div class="gallery-item" data-category="nature">
+      <img src="images/nature-1.jpg" alt="Nature 1">
+    </div>
+
+
+    <div class="gallery-item" data-category="nature">
+      <img src="images/nature-2.jpg" alt="Nature 2">
+    </div>
+
+
+    <div class="gallery-item" data-category="nature">
+      <img src="images/nature-3.jpg" alt="Nature 3">
+    </div>
+
+
+    <div class="gallery-item" data-category="nature">
+      <img src="images/nature-4.jpg" alt="Nature 4">
+    </div>
+
+<!-- people -->
+
+        <div class="gallery-item" data-category="people">
+      <img src="images/people-1.png" alt="People 1">
+    </div>
+
+  
+
+        <div class="gallery-item" data-category="people">
+      <img src="images/people-2.png" alt="People 2">
+    </div>
+
+        <div class="gallery-item" data-category="people">
+      <img src="images/people-3.png" alt="People 3">
+    </div>
+
+        <div class="gallery-item" data-category="people">
+      <img src="images/people-4.png" alt="People 3">
+    </div>
+
+
+
+    <!-- people end -->
+        <div class="gallery-item" data-category="city">
+      <img src="images/city-1.png" alt="City 3">
+    </div>
+
+
+        <div class="gallery-item" data-category="city">
+      <img src="images/city-2.png" alt="City 4">
+    </div>
+
+      <div class="gallery-item" data-category="city">
+      <img src="images/city-3.jpg" alt="City 1">
+    </div>
+
+    </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="">
+    <div class="lightbox-controls">
+      <button id="prev">Prev</button>
+      <button id="next">Next</button>
+    </div>
+  </div>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
+ 
